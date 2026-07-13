@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "appId": "aml-transaction-monitoring",
+  "workflows": [
+    {
+      "id": "customer-onboarding",
+      "title": "Customer KYC Intake",
+      "description": "Capture a customer profile, route it through local KYC screening, and record the onboarding decision.",
+      "fields": [
+        {"key": "customerId", "label": "Customer ID", "type": "text", "required": true},
+        {"key": "legalName", "label": "Legal Name", "type": "text", "required": true},
+        {"key": "customerType", "label": "Customer Type", "type": "select", "required": true, "options": ["Individual", "Business", "Trust", "Nonprofit"]},
+        {"key": "jurisdiction", "label": "Jurisdiction", "type": "text", "required": true},
+        {"key": "intakeChannel", "label": "Intake Channel", "type": "select", "required": true, "options": ["Manual", "Local CSV", "Configured API"]}
+      ],
+      "states": ["draft", "screening", "review", "approved", "rejected"],
+      "transitions": [
+        {"id": "submit", "label": "Submit for Screening", "from": ["draft"], "to": "screening"},
+        {"id": "screen", "label": "Complete Screening", "from": ["screening"], "to": "review"},
+        {"id": "approve", "label": "Approve Customer", "from": ["review"], "to": "approved"},
+        {"id": "reject", "label": "Reject Customer", "from": ["screening", "review"], "to": "rejected"}
+      ],
+      "seeds": [{"id": "kyc-1001", "state": "draft", "customerId": "CUST-1001", "legalName": "Northstar Hardware LLC", "customerType": "Business", "jurisdiction": "US-NY", "intakeChannel": "Manual"}]
+    },
+    {
+      "id": "transaction-monitoring",
+      "title": "Transaction Monitoring Run",
+      "description": "Analyze a locally recorded transaction against monitoring rules and route material signals for review.",
+      "fields": [
+        {"key": "transactionRef", "label": "Transaction Reference", "type": "text", "required": true},
+        {"key": "accountId", "label": "Account ID", "type": "text", "required": true},
+        {"key": "amount", "label": "Amount", "type": "number", "required": true},
+        {"key": "currency", "label": "Currency", "type": "select", "required": true, "options": ["USD", "EUR", "GBP", "CAD"]},
+        {"key": "ruleSet", "label": "Rule Set", "type": "select", "required": true, "options": ["Retail baseline", "Business baseline", "High-risk corridor"]}
+      ],
+      "states": ["captured", "analyzed", "flagged", "cleared", "escalated"],
+      "transitions": [
+        {"id": "analyze", "label": "Run Analysis", "from": ["captured"], "to": "analyzed"},
+        {"id": "flag", "label": "Flag Transaction", "from": ["analyzed"], "to": "flagged"},
+        {"id": "clear", "label": "Clear Transaction", "from": ["analyzed", "flagged"], "to": "cleared"},
+        {"id": "escalate", "label": "Escalate Alert", "from": ["flagged"], "to": "escalated"}
+      ],
+      "seeds": [{"id": "txn-run-1001", "state": "captured", "transactionRef": "TXN-2026-0713-001", "accountId": "ACCT-2048", "amount": 18750, "currency": "USD", "ruleSet": "Business baseline"}]
+    },
+    {
+      "id": "sanctions-media-screening",
+      "title": "Sanctions and Adverse Media Screening",
+      "description": "Run a test-ready entity screen using a declared local or configured provider and document possible matches.",
+      "fields": [
+        {"key": "entityName", "label": "Entity Name", "type": "text", "required": true},
+        {"key": "entityType", "label": "Entity Type", "type": "select", "required": true, "options": ["Person", "Organization", "Vessel", "Address"]},
+        {"key": "screeningScope", "label": "Screening Scope", "type": "select", "required": true, "options": ["Sanctions", "PEP", "Adverse media", "All"]},
+        {"key": "provider", "label": "Screening Provider", "type": "select", "required": true, "options": ["Local test list", "Manual review", "Configured provider"]},
+        {"key": "matchThreshold", "label": "Match Threshold", "type": "number", "required": true, "default": 85}
+      ],
+      "states": ["queued", "running", "potential-match", "cleared", "escalated"],
+      "transitions": [
+        {"id": "start", "label": "Start Screen", "from": ["queued"], "to": "running"},
+        {"id": "match", "label": "Record Potential Match", "from": ["running"], "to": "potential-match"},
+        {"id": "clear", "label": "Clear Screen", "from": ["running", "potential-match"], "to": "cleared"},
+        {"id": "escalate", "label": "Escalate Match", "from": ["potential-match"], "to": "escalated"}
+      ],
+      "seeds": [{"id": "screen-1001", "state": "queued", "entityName": "Northstar Hardware LLC", "entityType": "Organization", "screeningScope": "All", "provider": "Local test list", "matchThreshold": 85}]
+    },
+    {
+      "id": "alert-triage",
+      "title": "AML Alert Triage",
+      "description": "Classify a monitoring alert, capture analyst reasoning, and decide whether it becomes an investigation.",
+      "fields": [
+        {"key": "alertId", "label": "Alert ID", "type": "text", "required": true},
+        {"key": "typology", "label": "Typology", "type": "select", "required": true, "options": ["Structuring", "Rapid movement", "Unusual geography", "Velocity", "Other"]},
+        {"key": "severity", "label": "Severity", "type": "select", "required": true, "options": ["Low", "Medium", "High", "Critical"]},
+        {"key": "analyst", "label": "Assigned Analyst", "type": "text", "required": true},
+        {"key": "triageNotes", "label": "Triage Notes", "type": "textarea", "required": true}
+      ],
+      "states": ["new", "triaged", "in-review", "escalated", "closed"],
+      "transitions": [
+        {"id": "triage", "label": "Complete Triage", "from": ["new"], "to": "triaged"},
+        {"id": "review", "label": "Send to Review", "from": ["triaged"], "to": "in-review"},
+        {"id": "escalate", "label": "Open Investigation", "from": ["triaged", "in-review"], "to": "escalated"},
+        {"id": "close", "label": "Close as False Positive", "from": ["triaged", "in-review"], "to": "closed"}
+      ],
+      "seeds": [{"id": "triage-1001", "state": "new", "alertId": "ALT-4821", "typology": "Rapid movement", "severity": "High", "analyst": "Jordan Lee", "triageNotes": "Review same-day inbound and outbound transfers before disposition."}]
+    },
+    {
+      "id": "investigation-case",
+      "title": "Financial Crime Investigation",
+      "description": "Manage evidence gathering, peer review, and a documented decision for an escalated AML case.",
+      "fields": [
+        {"key": "caseId", "label": "Case ID", "type": "text", "required": true},
+        {"key": "leadAnalyst", "label": "Lead Analyst", "type": "text", "required": true},
+        {"key": "scope", "label": "Investigation Scope", "type": "textarea", "required": true},
+        {"key": "dueDate", "label": "Due Date", "type": "date", "required": true},
+        {"key": "priority", "label": "Priority", "type": "select", "required": true, "options": ["Standard", "High", "Urgent"]}
+      ],
+      "states": ["open", "gathering", "peer-review", "decisioned", "closed"],
+      "transitions": [
+        {"id": "gather", "label": "Begin Evidence Gathering", "from": ["open"], "to": "gathering"},
+        {"id": "peer-review", "label": "Submit for Peer Review", "from": ["gathering"], "to": "peer-review"},
+        {"id": "decide", "label": "Record Decision", "from": ["peer-review"], "to": "decisioned"},
+        {"id": "close", "label": "Close Case", "from": ["decisioned"], "to": "closed"}
+      ],
+      "seeds": [{"id": "investigation-1001", "state": "open", "caseId": "AML-CASE-1001", "leadAnalyst": "Morgan Chen", "scope": "Review alerted accounts, counterparties, and ninety days of transaction history.", "dueDate": "2026-07-24", "priority": "High"}]
+    },
+    {
+      "id": "sar-filing",
+      "title": "SAR Draft and Filing Control",
+      "description": "Draft, quality-review, approve, and locally record a suspicious activity report filing lifecycle.",
+      "fields": [
+        {"key": "caseId", "label": "Investigation Case", "type": "text", "required": true},
+        {"key": "jurisdiction", "label": "Filing Jurisdiction", "type": "select", "required": true, "options": ["US FinCEN", "UK NCA", "EU FIU", "Other"]},
+        {"key": "filingDeadline", "label": "Filing Deadline", "type": "date", "required": true},
+        {"key": "narrative", "label": "Narrative", "type": "textarea", "required": true},
+        {"key": "filingChannel", "label": "Filing Channel", "type": "select", "required": true, "options": ["Local export", "Manual portal", "Configured integration"]}
+      ],
+      "states": ["draft", "quality-review", "approved", "filed", "acknowledged"],
+      "transitions": [
+        {"id": "review", "label": "Submit for Quality Review", "from": ["draft"], "to": "quality-review"},
+        {"id": "approve", "label": "Approve Filing", "from": ["quality-review"], "to": "approved"},
+        {"id": "file", "label": "Record as Filed", "from": ["approved"], "to": "filed"},
+        {"id": "acknowledge", "label": "Record Acknowledgement", "from": ["filed"], "to": "acknowledged"}
+      ],
+      "seeds": [{"id": "sar-1001", "state": "draft", "caseId": "AML-CASE-1001", "jurisdiction": "US FinCEN", "filingDeadline": "2026-08-05", "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval.", "filingChannel": "Local export"}]
+    },
+    {
+      "id": "periodic-review",
+      "title": "Customer Periodic Review",
+      "description": "Refresh customer information, reassess risk, and record standard or enhanced due diligence outcomes.",
+      "fields": [
+        {"key": "customerId", "label": "Customer ID", "type": "text", "required": true},
+        {"key": "reviewReason", "label": "Review Reason", "type": "select", "required": true, "options": ["Scheduled refresh", "Risk event", "Ownership change", "Regulatory request"]},
+        {"key": "currentRisk", "label": "Current Risk", "type": "select", "required": true, "options": ["Low", "Medium", "High"]},
+        {"key": "owner", "label": "Review Owner", "type": "text", "required": true},
+        {"key": "dueDate", "label": "Due Date", "type": "date", "required": true}
+      ],
+      "states": ["scheduled", "gathering", "assessment", "enhanced-due-diligence", "complete"],
+      "transitions": [
+        {"id": "start", "label": "Start Refresh", "from": ["scheduled"], "to": "gathering"},
+        {"id": "assess", "label": "Assess Risk", "from": ["gathering"], "to": "assessment"},
+        {"id": "edd", "label": "Require Enhanced Due Diligence", "from": ["assessment"], "to": "enhanced-due-diligence"},
+        {"id": "complete", "label": "Complete Review", "from": ["assessment", "enhanced-due-diligence"], "to": "complete"}
+      ],
+      "seeds": [{"id": "review-1001", "state": "scheduled", "customerId": "CUST-1001", "reviewReason": "Scheduled refresh", "currentRisk": "Medium", "owner": "Taylor Brooks", "dueDate": "2026-08-15"}]
+    },
+    {
+      "id": "compliance-reporting",
+      "title": "AML Compliance Report Delivery",
+      "description": "Generate a local management or regulatory-ready report and explicitly track its delivery method and status.",
+      "fields": [
+        {"key": "reportType", "label": "Report Type", "type": "select", "required": true, "options": ["Alert operations", "Case aging", "SAR register", "Risk coverage"]},
+        {"key": "periodEnd", "label": "Period End", "type": "date", "required": true},
+        {"key": "format", "label": "Format", "type": "select", "required": true, "options": ["PDF", "CSV", "JSON"]},
+        {"key": "deliveryMethod", "label": "Delivery Method", "type": "select", "required": true, "options": ["Local download", "Manual upload", "Configured integration"]},
+        {"key": "providerStatus", "label": "Provider Status", "type": "select", "required": true, "options": ["Not required", "Not configured", "Configured"]}
+      ],
+      "states": ["requested", "generating", "ready", "delivered", "failed"],
+      "transitions": [
+        {"id": "generate", "label": "Generate Report", "from": ["requested", "failed"], "to": "generating"},
+        {"id": "ready", "label": "Mark Ready", "from": ["generating"], "to": "ready"},
+        {"id": "deliver", "label": "Record Delivery", "from": ["ready"], "to": "delivered"},
+        {"id": "fail", "label": "Record Failure", "from": ["generating"], "to": "failed"}
+      ],
+      "seeds": [{"id": "report-1001", "state": "requested", "reportType": "Case aging", "periodEnd": "2026-06-30", "format": "PDF", "deliveryMethod": "Local download", "providerStatus": "Not required"}]
+    }
+  ]
+}
