@@ -602,13 +602,70 @@
     ]
   },
   {
+    "name": "AI",
+    "canonicalKey": "ai",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools"
+    ],
+    "sourceProjects": [
+      "AIAntiFraud"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/AITools.js:1",
+        "route": "/ai-tools",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
     "name": "AI Adverse Media Screen",
     "canonicalKey": "adverse ai media screen",
-    "aliases": [
-      "AI Adverse Media Screen Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/adverse-media-screen"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIAdverseMediaScreenPage.js",
+        "route": "/ai/adverse-media-screen",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:50",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Adverse Media Screen Page",
+    "canonicalKey": "adverse ai media screen",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -621,13 +678,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:50",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -811,11 +861,42 @@
   {
     "name": "AI Beneficial Owner Trace",
     "canonicalKey": "ai beneficial owner trace",
-    "aliases": [
-      "AI Beneficial Owner Trace Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/beneficial-owner-trace"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIBeneficialOwnerTracePage.js",
+        "route": "/ai/beneficial-owner-trace",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:57",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Beneficial Owner Trace Page",
+    "canonicalKey": "ai beneficial owner trace",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -828,13 +909,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:57",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -936,11 +1010,42 @@
   {
     "name": "AI Customer Risk Score",
     "canonicalKey": "ai customer risk score",
-    "aliases": [
-      "AI Customer Risk Score Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/customer-risk-score"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AICustomerRiskScorePage.js",
+        "route": "/ai/customer-risk-score",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:65",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Customer Risk Score Page",
+    "canonicalKey": "ai customer risk score",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -954,13 +1059,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:65",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AICustomerRiskScorePage.js",
@@ -972,11 +1070,42 @@
   {
     "name": "AI Edd Questionnaire",
     "canonicalKey": "ai edd questionnaire",
-    "aliases": [
-      "AI Edd Questionnaire Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/edd-questionnaire"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIEddQuestionnairePage.js",
+        "route": "/ai/edd-questionnaire",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:59",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Edd Questionnaire Page",
+    "canonicalKey": "ai edd questionnaire",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -990,17 +1119,44 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:59",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AIEddQuestionnairePage.js",
         "route": "/AIEddQuestionnairePage",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Executive Brief",
+    "canonicalKey": "ai brief executive",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/executive-brief"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
+        "route": "/ai/executive-brief",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:63",
+        "route": "",
         "originApp": "financial-services/aml-transaction-monitoring"
       }
     ]
@@ -1056,11 +1212,42 @@
   {
     "name": "AI False Positive Classifier",
     "canonicalKey": "ai classifier false positive",
-    "aliases": [
-      "AI False Positive Classifier Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/false-positive-classifier"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIFalsePositiveClassifierPage.js",
+        "route": "/ai/false-positive-classifier",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:49",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI False Positive Classifier Page",
+    "canonicalKey": "ai classifier false positive",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1073,13 +1260,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:49",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1230,11 +1410,42 @@
   {
     "name": "AI Investigation Summary",
     "canonicalKey": "ai investigation summary",
-    "aliases": [
-      "AI Investigation Summary Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/investigation-summary"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIInvestigationSummaryPage.js",
+        "route": "/ai/investigation-summary",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:55",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Investigation Summary Page",
+    "canonicalKey": "ai investigation summary",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1248,13 +1459,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:55",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AIInvestigationSummaryPage.js",
@@ -1266,11 +1470,42 @@
   {
     "name": "AI Jurisdictional Risk",
     "canonicalKey": "ai jurisdictional risk",
-    "aliases": [
-      "AI Jurisdictional Risk Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/jurisdictional-risk"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIJurisdictionalRiskPage.js",
+        "route": "/ai/jurisdictional-risk",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:67",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Jurisdictional Risk Page",
+    "canonicalKey": "ai jurisdictional risk",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1283,13 +1518,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:67",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1304,9 +1532,12 @@
     "canonicalKey": "ai kyc onboarding pre screen",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/kyc-onboarding-prescreen"
+    ],
     "sourceProjects": [
       "AIAMLTransactionMonitoring"
     ],
@@ -1314,6 +1545,13 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIKycOnboardingPrescreenPage.js",
+        "route": "/ai/kyc-onboarding-prescreen",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1352,11 +1590,42 @@
   {
     "name": "AI Kyc Refresh Summary",
     "canonicalKey": "ai kyc refresh summary",
-    "aliases": [
-      "AI Kyc Refresh Summary Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/kyc-refresh-summary"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIKycRefreshSummaryPage.js",
+        "route": "/ai/kyc-refresh-summary",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:68",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Kyc Refresh Summary Page",
+    "canonicalKey": "ai kyc refresh summary",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1370,13 +1639,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:68",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AIKycRefreshSummaryPage.js",
@@ -1388,11 +1650,42 @@
   {
     "name": "AI Network Analysis",
     "canonicalKey": "ai analysis network",
-    "aliases": [
-      "AI Network Analysis Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/network-analysis"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AINetworkAnalysisPage.js",
+        "route": "/ai/network-analysis",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:56",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Network Analysis Page",
+    "canonicalKey": "ai analysis network",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1406,13 +1699,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:56",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AINetworkAnalysisPage.js",
@@ -1424,11 +1710,42 @@
   {
     "name": "AI Peer Group Compare",
     "canonicalKey": "ai compare group peer",
-    "aliases": [
-      "AI Peer Group Compare Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/peer-group-compare"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIPeerGroupComparePage.js",
+        "route": "/ai/peer-group-compare",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:66",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Peer Group Compare Page",
+    "canonicalKey": "ai compare group peer",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1441,13 +1758,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:66",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1534,11 +1844,42 @@
   {
     "name": "AI Regulatory Filing Draft",
     "canonicalKey": "ai draft filing regulatory",
-    "aliases": [
-      "AI Regulatory Filing Draft Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/regulatory-filing-draft"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AIRegulatoryFilingDraftPage.js",
+        "route": "/ai/regulatory-filing-draft",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:64",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Regulatory Filing Draft Page",
+    "canonicalKey": "ai draft filing regulatory",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1551,13 +1892,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:64",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1704,13 +2038,10 @@
     ]
   },
   {
-    "name": "AI Sanctions Name Match",
+    "name": "AI Sanction Name Match Page",
     "canonicalKey": "ai match name sanction",
-    "aliases": [
-      "AI Sanction Name Match Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
       "page"
     ],
     "routes": [
@@ -1729,6 +2060,33 @@
         "path": "frontend/src/pages/AISanctionNameMatchPage.js",
         "route": "/AISanctionNameMatchPage",
         "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Sanctions Name Match",
+    "canonicalKey": "ai match name sanction",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/sanction-name-match"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AISanctionNameMatchPage.js",
+        "route": "/ai/sanction-name-match",
+        "originApp": "financial-services/aml-transaction-monitoring"
       },
       {
         "kind": "navigation",
@@ -1742,11 +2100,42 @@
   {
     "name": "AI Sar Narrative Draft",
     "canonicalKey": "ai draft narrative sar",
-    "aliases": [
-      "AI Sar Narrative Draft Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/sar-narrative-draft"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AISarNarrativeDraftPage.js",
+        "route": "/ai/sar-narrative-draft",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:54",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Sar Narrative Draft Page",
+    "canonicalKey": "ai draft narrative sar",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1759,13 +2148,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:54",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1819,11 +2201,42 @@
   {
     "name": "AI Source Of Funds Explain",
     "canonicalKey": "ai explain fund of source",
-    "aliases": [
-      "AI Source Of Funds Explain Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/source-of-funds-explain"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AISourceOfFundsExplainPage.js",
+        "route": "/ai/source-of-funds-explain",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:58",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Source Of Funds Explain Page",
+    "canonicalKey": "ai explain fund of source",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1836,13 +2249,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:58",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -1941,7 +2347,6 @@
       "AICryptocurrencyTaxCalculator",
       "AIDAOGovernanceAssistant",
       "AIDebtCollectionOptimizer",
-      "AIForensicAccountingInvestigator",
       "AIInsuranceUnderwritingAgent",
       "AIMortgageUnderwritingAssistant",
       "aiFinancePlatform",
@@ -1955,7 +2360,6 @@
       "financial-services/carbon-credit-marketplace-verifier",
       "financial-services/grounded-claims",
       "financial-services/insurance-claims-adjuster",
-      "financial-services/invoice-processing",
       "financial-services/smart-contract-auditor",
       "financial-services/trading-merged"
     ],
@@ -2024,20 +2428,6 @@
         "originApp": "financial-services/audit-workpaper-automation"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIForensicAccountingInvestigator",
-        "path": "frontend/src/App.js:164",
-        "route": "/ai-center",
-        "originApp": "financial-services/invoice-processing"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIForensicAccountingInvestigator",
-        "path": "frontend/src/pages/AICenter.js",
-        "route": "/AICenter",
-        "originApp": "financial-services/invoice-processing"
-      },
-      {
         "kind": "navigation",
         "sourceProject": "claudeTrading",
         "path": "client/src/components/Sidebar.jsx:51",
@@ -2064,20 +2454,6 @@
         "path": "client/src/pages/Dashboard.jsx:24",
         "route": "/ai-center",
         "originApp": "financial-services/trading-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "insuranceAgenc",
-        "path": "src/app/(dashboard)/ai/page.tsx",
-        "route": "/ai",
-        "originApp": "financial-services/grounded-claims"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "insuranceAgenc",
-        "path": "src/components/layout/Sidebar.tsx:197",
-        "route": "/ai",
-        "originApp": "financial-services/grounded-claims"
       },
       {
         "kind": "navigation",
@@ -2203,11 +2579,42 @@
   {
     "name": "AI Transaction Anomaly",
     "canonicalKey": "ai anomaly transaction",
-    "aliases": [
-      "AI Transaction Anomaly Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/transaction-anomaly"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AITransactionAnomalyPage.js",
+        "route": "/ai/transaction-anomaly",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:47",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Transaction Anomaly Page",
+    "canonicalKey": "ai anomaly transaction",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -2221,13 +2628,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:47",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/AITransactionAnomalyPage.js",
@@ -2239,11 +2639,42 @@
   {
     "name": "AI Typology Detect",
     "canonicalKey": "ai detect typology",
-    "aliases": [
-      "AI Typology Detect Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/typology-detect"
+    ],
+    "sourceProjects": [
+      "AIAMLTransactionMonitoring"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/pages/AITypologyDetectPage.js",
+        "route": "/ai/typology-detect",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAMLTransactionMonitoring",
+        "path": "frontend/src/components/Sidebar.js:46",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "AI Typology Detect Page",
+    "canonicalKey": "ai detect typology",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -2256,13 +2687,6 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/components/Sidebar.js:46",
-        "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -2316,6 +2740,32 @@
         "sourceProject": "AiFinancialReportGenerator",
         "path": "frontend/src/pages/Dashboard.js:29",
         "route": "/ai-variance-explainer",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
+    "name": "Alert Alert Id",
+    "canonicalKey": "alert id",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/fraud-alerts/:id"
+    ],
+    "sourceProjects": [
+      "AIAntiFraud"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/AlertDetail.js:1",
+        "route": "/fraud-alerts/:id",
         "originApp": "financial-services/aml-transaction-monitoring"
       }
     ]
@@ -5016,6 +5466,7 @@
     "canonicalKey": "behavioral pattern",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -5029,6 +5480,13 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/BehavioralPatterns.js:1",
+        "route": "/behavioral-patterns",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAntiFraud",
@@ -7010,6 +7468,7 @@
     "canonicalKey": "chargeback",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -7023,6 +7482,13 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/Chargebacks.js:1",
+        "route": "/chargebacks",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAntiFraud",
@@ -8629,27 +9095,29 @@
   {
     "name": "Credit Scores",
     "canonicalKey": "credit score",
-    "aliases": [
-      "Credit Score"
-    ],
+    "aliases": [],
     "kinds": [
-      "api",
+      "ai-page",
       "page"
     ],
     "routes": [
       "/CreditScores",
-      "/credit-score",
       "/credit-scores"
     ],
     "sourceProjects": [
-      "AIAntiFraud",
-      "AICreditRiskAssessmentAgent"
+      "AIAntiFraud"
     ],
     "consolidatedFromApps": [
-      "financial-services/aml-transaction-monitoring",
-      "financial-services/carbon-credit-marketplace-verifier"
+      "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/CreditScores.js:1",
+        "route": "/credit-scores",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAntiFraud",
@@ -8670,13 +9138,6 @@
         "path": "client/src/pages/CreditScores.js",
         "route": "/CreditScores",
         "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AICreditRiskAssessmentAgent",
-        "path": "backend/src/routes/customViews.js:28",
-        "route": "/credit-score",
-        "originApp": "financial-services/carbon-credit-marketplace-verifier"
       }
     ]
   },
@@ -12738,6 +13199,72 @@
     ]
   },
   {
+    "name": "Fraud Detection",
+    "canonicalKey": "detection fraud",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/FraudDetection",
+      "/ai/fraud-detection",
+      "/fraud-detection"
+    ],
+    "sourceProjects": [
+      "AIExpenseReportAuditor",
+      "aiFinancePlatform"
+    ],
+    "consolidatedFromApps": [
+      "financial-services/aml-transaction-monitoring",
+      "financial-services/invoice-processing"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIExpenseReportAuditor",
+        "path": "client/src/App.jsx:208",
+        "route": "/ai/fraud-detection",
+        "originApp": "financial-services/invoice-processing"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIExpenseReportAuditor",
+        "path": "client/src/App.jsx:70",
+        "route": "/ai/fraud-detection",
+        "originApp": "financial-services/invoice-processing"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIExpenseReportAuditor",
+        "path": "client/src/pages/Dashboard.jsx:28",
+        "route": "/ai/fraud-detection",
+        "originApp": "financial-services/invoice-processing"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "aiFinancePlatform",
+        "path": "frontend/src/components/Sidebar.js:54",
+        "route": "",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aiFinancePlatform",
+        "path": "frontend/src/App.js:178",
+        "route": "/fraud-detection",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aiFinancePlatform",
+        "path": "frontend/src/pages/FraudDetection.js",
+        "route": "/FraudDetection",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      }
+    ]
+  },
+  {
     "name": "Fraud Readiness",
     "canonicalKey": "fraud readiness",
     "aliases": [],
@@ -12768,6 +13295,7 @@
     "canonicalKey": "fraud rule",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -12781,6 +13309,13 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/FraudRules.js:1",
+        "route": "/fraud-rules",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAntiFraud",
@@ -17847,6 +18382,7 @@
     "canonicalKey": "merchant profile",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -17860,6 +18396,13 @@
       "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/MerchantProfiles.js:1",
+        "route": "/merchant-profiles",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAntiFraud",
@@ -27879,183 +28422,27 @@
   {
     "name": "Transactions",
     "canonicalKey": "transaction",
-    "aliases": [
-      "Edit Transaction Page",
-      "Transactions Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
-      "model",
       "navigation",
       "page"
     ],
     "routes": [
       "/Transactions",
-      "/Transactions/EditTransactionPage",
-      "/Transactions/TransactionsPage",
-      "/TransactionsPage",
-      "/transactions",
-      "transactions"
+      "/transactions"
     ],
     "sourceProjects": [
       "AIAMLTransactionMonitoring",
       "AIAntiFraud",
-      "AIClimateFinanceCarbonRegistry",
-      "AICryptocurrencyTaxCalculator",
-      "AIForensicAccountingInvestigator",
       "AIPersonalFinanceMultiAgent",
-      "AIWealthManagementRoboAdvisor",
-      "aiFinancePlatform",
-      "cash_flow"
+      "aiFinancePlatform"
     ],
     "consolidatedFromApps": [
-      "financial-services/aml-transaction-monitoring",
-      "financial-services/invoice-processing",
-      "financial-services/revenue-recognition-engine",
-      "financial-services/smart-contract-auditor",
-      "financial-services/trading-merged"
+      "financial-services/aml-transaction-monitoring"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIClimateFinanceCarbonRegistry",
-        "path": "frontend/src/components/Sidebar.js:10",
-        "route": "",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClimateFinanceCarbonRegistry",
-        "path": "frontend/src/App.js:129",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClimateFinanceCarbonRegistry",
-        "path": "frontend/src/components/Dashboard.js:11",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClimateFinanceCarbonRegistry",
-        "path": "frontend/src/components/Sidebar.js:10",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "backend/src/models/Transaction.js",
-        "route": "",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "frontend/src/components/Sidebar.js:10",
-        "route": "",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "frontend/src/App.js:95",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "frontend/src/components/Sidebar.js:10",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "frontend/src/pages/Dashboard.js:7",
-        "route": "/transactions",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClimateFinanceCarbonRegistry",
-        "path": "frontend/src/pages/TransactionsPage.js",
-        "route": "/TransactionsPage",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICryptocurrencyTaxCalculator",
-        "path": "frontend/src/pages/TransactionsPage.js",
-        "route": "/TransactionsPage",
-        "originApp": "financial-services/smart-contract-auditor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIForensicAccountingInvestigator",
-        "path": "backend/src/routes/data-import.js:40",
-        "route": "/transactions",
-        "originApp": "financial-services/invoice-processing"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "cash_flow",
-        "path": "src/pages/Transactions/EditTransactionPage.tsx",
-        "route": "/Transactions/EditTransactionPage",
-        "originApp": "financial-services/revenue-recognition-engine"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "cash_flow",
-        "path": "src/api/routes/quickbooks.js:62",
-        "route": "/transactions",
-        "originApp": "financial-services/revenue-recognition-engine"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "cash_flow",
-        "path": "src/router/AppRouter.tsx:63",
-        "route": "/transactions",
-        "originApp": "financial-services/revenue-recognition-engine"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "cash_flow",
-        "path": "src/pages/Transactions/TransactionsPage.tsx",
-        "route": "/Transactions/TransactionsPage",
-        "originApp": "financial-services/revenue-recognition-engine"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWealthManagementRoboAdvisor",
-        "path": "client/src/App.jsx:81",
-        "route": "transactions",
-        "originApp": "financial-services/trading-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWealthManagementRoboAdvisor",
-        "path": "client/src/components/Layout.jsx:14",
-        "route": "/transactions",
-        "originApp": "financial-services/trading-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWealthManagementRoboAdvisor",
-        "path": "client/src/pages/Dashboard.jsx:8",
-        "route": "/transactions",
-        "originApp": "financial-services/trading-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWealthManagementRoboAdvisor",
-        "path": "client/src/pages/Transactions.jsx",
-        "route": "/Transactions",
-        "originApp": "financial-services/trading-merged"
-      },
       {
         "kind": "api",
         "sourceProject": "AIAMLTransactionMonitoring",
@@ -28081,6 +28468,13 @@
         "kind": "page",
         "sourceProject": "AIAMLTransactionMonitoring",
         "path": "frontend/src/pages/Dashboard.js:11",
+        "route": "/transactions",
+        "originApp": "financial-services/aml-transaction-monitoring"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAntiFraud",
+        "path": "client/src/pages/Transactions.js:1",
         "route": "/transactions",
         "originApp": "financial-services/aml-transaction-monitoring"
       },
@@ -28152,20 +28546,6 @@
         "sourceProject": "aiFinancePlatform",
         "path": "frontend/src/components/Sidebar.js:96",
         "route": "",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAMLTransactionMonitoring",
-        "path": "frontend/src/pages/TransactionsPage.js",
-        "route": "/TransactionsPage",
-        "originApp": "financial-services/aml-transaction-monitoring"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPersonalFinanceMultiAgent",
-        "path": "frontend/src/pages/TransactionsPage.js",
-        "route": "/TransactionsPage",
         "originApp": "financial-services/aml-transaction-monitoring"
       }
     ]

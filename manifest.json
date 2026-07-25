@@ -13,12 +13,12 @@
     "aiFinancePlatform",
     "financialServices"
   ],
-  "featureCount": 604,
-  "candidateFeatureCount": 801,
-  "eliminatedSimilarFeatures": 197,
-  "evidenceCount": 2389,
-  "aiPageCount": 17,
-  "sourceAIPageCount": 17,
+  "featureCount": 624,
+  "candidateFeatureCount": 803,
+  "eliminatedSimilarFeatures": 179,
+  "evidenceCount": 2395,
+  "aiPageCount": 26,
+  "sourceAIPageCount": 26,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -27,6 +27,6 @@
     "seededTables": 24,
     "seededRows": 360
   },
-  "visibleFeatureCount": 52,
+  "visibleFeatureCount": 67,
   "featureVisibilityMode": "seeded-or-ai"
 }

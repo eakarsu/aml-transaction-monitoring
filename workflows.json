@@ -96,135 +96,135 @@
           "id": "customer-onboarding-001",
           "state": "draft",
           "customerId": "AML-TRANSA-0001",
-          "legalName": "Northstar Hardware LLC — North Region — North Region",
+          "legalName": "Northstar Hardware LLC — North Region — North Region — North Region — North Region — North Region",
           "customerType": "Individual",
-          "jurisdiction": "US-NY — North Region — North Region",
+          "jurisdiction": "US-NY — North Region — North Region — North Region — North Region — North Region",
           "intakeChannel": "Manual"
         },
         {
           "id": "customer-onboarding-002",
           "state": "draft",
           "customerId": "AML-TRANSA-0002",
-          "legalName": "Northstar Hardware LLC — Enterprise Account — Enterprise Account",
+          "legalName": "Northstar Hardware LLC — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "customerType": "Business",
-          "jurisdiction": "US-NY — Enterprise Account — Enterprise Account",
+          "jurisdiction": "US-NY — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "intakeChannel": "Local CSV"
         },
         {
           "id": "customer-onboarding-003",
           "state": "draft",
           "customerId": "AML-TRANSA-0003",
-          "legalName": "Northstar Hardware LLC — Quarterly Cycle — Quarterly Cycle",
+          "legalName": "Northstar Hardware LLC — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "customerType": "Trust",
-          "jurisdiction": "US-NY — Quarterly Cycle — Quarterly Cycle",
+          "jurisdiction": "US-NY — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "intakeChannel": "Configured API"
         },
         {
           "id": "customer-onboarding-004",
           "state": "draft",
           "customerId": "AML-TRANSA-0004",
-          "legalName": "Northstar Hardware LLC — Priority Queue — Priority Queue",
+          "legalName": "Northstar Hardware LLC — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "customerType": "Nonprofit",
-          "jurisdiction": "US-NY — Priority Queue — Priority Queue",
+          "jurisdiction": "US-NY — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "intakeChannel": "Manual"
         },
         {
           "id": "customer-onboarding-005",
           "state": "draft",
           "customerId": "AML-TRANSA-0005",
-          "legalName": "Northstar Hardware LLC — Operations Review — Operations Review",
+          "legalName": "Northstar Hardware LLC — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "customerType": "Individual",
-          "jurisdiction": "US-NY — Operations Review — Operations Review",
+          "jurisdiction": "US-NY — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "intakeChannel": "Local CSV"
         },
         {
           "id": "customer-onboarding-006",
           "state": "draft",
           "customerId": "AML-TRANSA-0006",
-          "legalName": "Northstar Hardware LLC — Customer Request — Customer Request",
+          "legalName": "Northstar Hardware LLC — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "customerType": "Business",
-          "jurisdiction": "US-NY — Customer Request — Customer Request",
+          "jurisdiction": "US-NY — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "intakeChannel": "Configured API"
         },
         {
           "id": "customer-onboarding-007",
           "state": "draft",
           "customerId": "AML-TRANSA-0007",
-          "legalName": "Northstar Hardware LLC — Compliance Check — Compliance Check",
+          "legalName": "Northstar Hardware LLC — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "customerType": "Trust",
-          "jurisdiction": "US-NY — Compliance Check — Compliance Check",
+          "jurisdiction": "US-NY — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "intakeChannel": "Manual"
         },
         {
           "id": "customer-onboarding-008",
           "state": "draft",
           "customerId": "AML-TRANSA-0008",
-          "legalName": "Northstar Hardware LLC — Service Window — Service Window",
+          "legalName": "Northstar Hardware LLC — Service Window — Service Window — Service Window — Service Window — Service Window",
           "customerType": "Nonprofit",
-          "jurisdiction": "US-NY — Service Window — Service Window",
+          "jurisdiction": "US-NY — Service Window — Service Window — Service Window — Service Window — Service Window",
           "intakeChannel": "Local CSV"
         },
         {
           "id": "customer-onboarding-009",
           "state": "draft",
           "customerId": "AML-TRANSA-0009",
-          "legalName": "Northstar Hardware LLC — Quality Sample — Quality Sample",
+          "legalName": "Northstar Hardware LLC — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "customerType": "Individual",
-          "jurisdiction": "US-NY — Quality Sample — Quality Sample",
+          "jurisdiction": "US-NY — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "intakeChannel": "Configured API"
         },
         {
           "id": "customer-onboarding-010",
           "state": "draft",
           "customerId": "AML-TRANSA-0010",
-          "legalName": "Northstar Hardware LLC — Management Review — Management Review",
+          "legalName": "Northstar Hardware LLC — Management Review — Management Review — Management Review — Management Review — Management Review",
           "customerType": "Business",
-          "jurisdiction": "US-NY — Management Review — Management Review",
+          "jurisdiction": "US-NY — Management Review — Management Review — Management Review — Management Review — Management Review",
           "intakeChannel": "Manual"
         },
         {
           "id": "customer-onboarding-011",
           "state": "draft",
           "customerId": "AML-TRANSA-0011",
-          "legalName": "Northstar Hardware LLC — Exception Follow-up — Exception Follow-up",
+          "legalName": "Northstar Hardware LLC — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "customerType": "Trust",
-          "jurisdiction": "US-NY — Exception Follow-up — Exception Follow-up",
+          "jurisdiction": "US-NY — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "intakeChannel": "Local CSV"
         },
         {
           "id": "customer-onboarding-012",
           "state": "draft",
           "customerId": "AML-TRANSA-0012",
-          "legalName": "Northstar Hardware LLC — Evidence Package — Evidence Package",
+          "legalName": "Northstar Hardware LLC — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "customerType": "Nonprofit",
-          "jurisdiction": "US-NY — Evidence Package — Evidence Package",
+          "jurisdiction": "US-NY — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "intakeChannel": "Configured API"
         },
         {
           "id": "customer-onboarding-013",
           "state": "draft",
           "customerId": "AML-TRANSA-0013",
-          "legalName": "Northstar Hardware LLC — Planning Cycle — Planning Cycle",
+          "legalName": "Northstar Hardware LLC — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "customerType": "Individual",
-          "jurisdiction": "US-NY — Planning Cycle — Planning Cycle",
+          "jurisdiction": "US-NY — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "intakeChannel": "Manual"
         },
         {
           "id": "customer-onboarding-014",
           "state": "draft",
           "customerId": "AML-TRANSA-0014",
-          "legalName": "Northstar Hardware LLC — Performance Review — Performance Review",
+          "legalName": "Northstar Hardware LLC — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "customerType": "Business",
-          "jurisdiction": "US-NY — Performance Review — Performance Review",
+          "jurisdiction": "US-NY — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "intakeChannel": "Local CSV"
         },
         {
           "id": "customer-onboarding-015",
           "state": "draft",
           "customerId": "AML-TRANSA-0015",
-          "legalName": "Northstar Hardware LLC — Final Verification — Final Verification",
+          "legalName": "Northstar Hardware LLC — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "customerType": "Trust",
-          "jurisdiction": "US-NY — Final Verification — Final Verification",
+          "jurisdiction": "US-NY — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "intakeChannel": "Configured API"
         }
       ]
@@ -322,7 +322,7 @@
         {
           "id": "transaction-monitoring-001",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — North Region — North Region",
+          "transactionRef": "TXN-2026-0713-001 — North Region — North Region — North Region — North Region — North Region",
           "accountId": "AML-TRANSA-0001",
           "amount": 18750.0,
           "currency": "USD",
@@ -331,126 +331,126 @@
         {
           "id": "transaction-monitoring-002",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Enterprise Account — Enterprise Account",
+          "transactionRef": "TXN-2026-0713-001 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "accountId": "AML-TRANSA-0002",
-          "amount": 18752.0,
+          "amount": 18755.0,
           "currency": "EUR",
           "ruleSet": "Business baseline"
         },
         {
           "id": "transaction-monitoring-003",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Quarterly Cycle — Quarterly Cycle",
+          "transactionRef": "TXN-2026-0713-001 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "accountId": "AML-TRANSA-0003",
-          "amount": 18754.0,
+          "amount": 18760.0,
           "currency": "GBP",
           "ruleSet": "High-risk corridor"
         },
         {
           "id": "transaction-monitoring-004",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Priority Queue — Priority Queue",
+          "transactionRef": "TXN-2026-0713-001 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "accountId": "AML-TRANSA-0004",
-          "amount": 18756.0,
+          "amount": 18765.0,
           "currency": "CAD",
           "ruleSet": "Retail baseline"
         },
         {
           "id": "transaction-monitoring-005",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Operations Review — Operations Review",
+          "transactionRef": "TXN-2026-0713-001 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "accountId": "AML-TRANSA-0005",
-          "amount": 18758.0,
+          "amount": 18770.0,
           "currency": "USD",
           "ruleSet": "Business baseline"
         },
         {
           "id": "transaction-monitoring-006",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Customer Request — Customer Request",
+          "transactionRef": "TXN-2026-0713-001 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "accountId": "AML-TRANSA-0006",
-          "amount": 18760.0,
+          "amount": 18775.0,
           "currency": "EUR",
           "ruleSet": "High-risk corridor"
         },
         {
           "id": "transaction-monitoring-007",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Compliance Check — Compliance Check",
+          "transactionRef": "TXN-2026-0713-001 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "accountId": "AML-TRANSA-0007",
-          "amount": 18762.0,
+          "amount": 18780.0,
           "currency": "GBP",
           "ruleSet": "Retail baseline"
         },
         {
           "id": "transaction-monitoring-008",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Service Window — Service Window",
+          "transactionRef": "TXN-2026-0713-001 — Service Window — Service Window — Service Window — Service Window — Service Window",
           "accountId": "AML-TRANSA-0008",
-          "amount": 18764.0,
+          "amount": 18785.0,
           "currency": "CAD",
           "ruleSet": "Business baseline"
         },
         {
           "id": "transaction-monitoring-009",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Quality Sample — Quality Sample",
+          "transactionRef": "TXN-2026-0713-001 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "accountId": "AML-TRANSA-0009",
-          "amount": 18766.0,
+          "amount": 18790.0,
           "currency": "USD",
           "ruleSet": "High-risk corridor"
         },
         {
           "id": "transaction-monitoring-010",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Management Review — Management Review",
+          "transactionRef": "TXN-2026-0713-001 — Management Review — Management Review — Management Review — Management Review — Management Review",
           "accountId": "AML-TRANSA-0010",
-          "amount": 18768.0,
+          "amount": 18795.0,
           "currency": "EUR",
           "ruleSet": "Retail baseline"
         },
         {
           "id": "transaction-monitoring-011",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Exception Follow-up — Exception Follow-up",
+          "transactionRef": "TXN-2026-0713-001 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "accountId": "AML-TRANSA-0011",
-          "amount": 18770.0,
+          "amount": 18800.0,
           "currency": "GBP",
           "ruleSet": "Business baseline"
         },
         {
           "id": "transaction-monitoring-012",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Evidence Package — Evidence Package",
+          "transactionRef": "TXN-2026-0713-001 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "accountId": "AML-TRANSA-0012",
-          "amount": 18772.0,
+          "amount": 18805.0,
           "currency": "CAD",
           "ruleSet": "High-risk corridor"
         },
         {
           "id": "transaction-monitoring-013",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Planning Cycle — Planning Cycle",
+          "transactionRef": "TXN-2026-0713-001 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "accountId": "AML-TRANSA-0013",
-          "amount": 18774.0,
+          "amount": 18810.0,
           "currency": "USD",
           "ruleSet": "Retail baseline"
         },
         {
           "id": "transaction-monitoring-014",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Performance Review — Performance Review",
+          "transactionRef": "TXN-2026-0713-001 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "accountId": "AML-TRANSA-0014",
-          "amount": 18776.0,
+          "amount": 18815.0,
           "currency": "EUR",
           "ruleSet": "Business baseline"
         },
         {
           "id": "transaction-monitoring-015",
           "state": "captured",
-          "transactionRef": "TXN-2026-0713-001 — Final Verification — Final Verification",
+          "transactionRef": "TXN-2026-0713-001 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "accountId": "AML-TRANSA-0015",
-          "amount": 18778.0,
+          "amount": 18820.0,
           "currency": "GBP",
           "ruleSet": "High-risk corridor"
         }
@@ -556,7 +556,7 @@
         {
           "id": "sanctions-media-screening-001",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — North Region — North Region",
+          "entityName": "Northstar Hardware LLC — North Region — North Region — North Region — North Region — North Region",
           "entityType": "Person",
           "screeningScope": "Sanctions",
           "provider": "Local test list",
@@ -565,128 +565,128 @@
         {
           "id": "sanctions-media-screening-002",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Enterprise Account — Enterprise Account",
+          "entityName": "Northstar Hardware LLC — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "entityType": "Organization",
           "screeningScope": "PEP",
           "provider": "Manual review",
-          "matchThreshold": 87.0
+          "matchThreshold": 90.0
         },
         {
           "id": "sanctions-media-screening-003",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Quarterly Cycle — Quarterly Cycle",
+          "entityName": "Northstar Hardware LLC — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "entityType": "Vessel",
           "screeningScope": "Adverse media",
-          "provider": "Configured provider",
-          "matchThreshold": 89.0
-        },
-        {
-          "id": "sanctions-media-screening-004",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Priority Queue — Priority Queue",
-          "entityType": "Address",
-          "screeningScope": "All",
-          "provider": "Local test list",
-          "matchThreshold": 91.0
-        },
-        {
-          "id": "sanctions-media-screening-005",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Operations Review — Operations Review",
-          "entityType": "Person",
-          "screeningScope": "Sanctions",
-          "provider": "Manual review",
-          "matchThreshold": 93.0
-        },
-        {
-          "id": "sanctions-media-screening-006",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Customer Request — Customer Request",
-          "entityType": "Organization",
-          "screeningScope": "PEP",
           "provider": "Configured provider",
           "matchThreshold": 95.0
         },
         {
-          "id": "sanctions-media-screening-007",
+          "id": "sanctions-media-screening-004",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Compliance Check — Compliance Check",
-          "entityType": "Vessel",
-          "screeningScope": "Adverse media",
-          "provider": "Local test list",
-          "matchThreshold": 97.0
-        },
-        {
-          "id": "sanctions-media-screening-008",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Service Window — Service Window",
+          "entityName": "Northstar Hardware LLC — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "entityType": "Address",
           "screeningScope": "All",
-          "provider": "Manual review",
-          "matchThreshold": 99.0
+          "provider": "Local test list",
+          "matchThreshold": 100.0
         },
         {
-          "id": "sanctions-media-screening-009",
+          "id": "sanctions-media-screening-005",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Quality Sample — Quality Sample",
+          "entityName": "Northstar Hardware LLC — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "entityType": "Person",
           "screeningScope": "Sanctions",
-          "provider": "Configured provider",
-          "matchThreshold": 101.0
-        },
-        {
-          "id": "sanctions-media-screening-010",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Management Review — Management Review",
-          "entityType": "Organization",
-          "screeningScope": "PEP",
-          "provider": "Local test list",
-          "matchThreshold": 103.0
-        },
-        {
-          "id": "sanctions-media-screening-011",
-          "state": "queued",
-          "entityName": "Northstar Hardware LLC — Exception Follow-up — Exception Follow-up",
-          "entityType": "Vessel",
-          "screeningScope": "Adverse media",
           "provider": "Manual review",
           "matchThreshold": 105.0
         },
         {
+          "id": "sanctions-media-screening-006",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "entityType": "Organization",
+          "screeningScope": "PEP",
+          "provider": "Configured provider",
+          "matchThreshold": 110.0
+        },
+        {
+          "id": "sanctions-media-screening-007",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "entityType": "Vessel",
+          "screeningScope": "Adverse media",
+          "provider": "Local test list",
+          "matchThreshold": 115.0
+        },
+        {
+          "id": "sanctions-media-screening-008",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "entityType": "Address",
+          "screeningScope": "All",
+          "provider": "Manual review",
+          "matchThreshold": 120.0
+        },
+        {
+          "id": "sanctions-media-screening-009",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "entityType": "Person",
+          "screeningScope": "Sanctions",
+          "provider": "Configured provider",
+          "matchThreshold": 125.0
+        },
+        {
+          "id": "sanctions-media-screening-010",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "entityType": "Organization",
+          "screeningScope": "PEP",
+          "provider": "Local test list",
+          "matchThreshold": 130.0
+        },
+        {
+          "id": "sanctions-media-screening-011",
+          "state": "queued",
+          "entityName": "Northstar Hardware LLC — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "entityType": "Vessel",
+          "screeningScope": "Adverse media",
+          "provider": "Manual review",
+          "matchThreshold": 135.0
+        },
+        {
           "id": "sanctions-media-screening-012",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Evidence Package — Evidence Package",
+          "entityName": "Northstar Hardware LLC — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "entityType": "Address",
           "screeningScope": "All",
           "provider": "Configured provider",
-          "matchThreshold": 107.0
+          "matchThreshold": 140.0
         },
         {
           "id": "sanctions-media-screening-013",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Planning Cycle — Planning Cycle",
+          "entityName": "Northstar Hardware LLC — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "entityType": "Person",
           "screeningScope": "Sanctions",
           "provider": "Local test list",
-          "matchThreshold": 109.0
+          "matchThreshold": 145.0
         },
         {
           "id": "sanctions-media-screening-014",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Performance Review — Performance Review",
+          "entityName": "Northstar Hardware LLC — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "entityType": "Organization",
           "screeningScope": "PEP",
           "provider": "Manual review",
-          "matchThreshold": 111.0
+          "matchThreshold": 150.0
         },
         {
           "id": "sanctions-media-screening-015",
           "state": "queued",
-          "entityName": "Northstar Hardware LLC — Final Verification — Final Verification",
+          "entityName": "Northstar Hardware LLC — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "entityType": "Vessel",
           "screeningScope": "Adverse media",
           "provider": "Configured provider",
-          "matchThreshold": 113.0
+          "matchThreshold": 155.0
         }
       ]
     },
@@ -790,7 +790,7 @@
           "typology": "Structuring",
           "severity": "Low",
           "analyst": "Avery Morgan",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — North Region — North Region"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — North Region — North Region — North Region — North Region — North Region"
         },
         {
           "id": "alert-triage-002",
@@ -799,7 +799,7 @@
           "typology": "Rapid movement",
           "severity": "Medium",
           "analyst": "Jordan Lee",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Enterprise Account — Enterprise Account"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "alert-triage-003",
@@ -808,7 +808,7 @@
           "typology": "Unusual geography",
           "severity": "High",
           "analyst": "Taylor Brooks",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Quarterly Cycle — Quarterly Cycle"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "alert-triage-004",
@@ -817,7 +817,7 @@
           "typology": "Velocity",
           "severity": "Critical",
           "analyst": "Morgan Chen",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Priority Queue — Priority Queue"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "alert-triage-005",
@@ -826,7 +826,7 @@
           "typology": "Other",
           "severity": "Low",
           "analyst": "Riley Patel",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Operations Review — Operations Review"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "alert-triage-006",
@@ -835,7 +835,7 @@
           "typology": "Structuring",
           "severity": "Medium",
           "analyst": "Casey Nguyen",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Customer Request — Customer Request"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "alert-triage-007",
@@ -844,7 +844,7 @@
           "typology": "Rapid movement",
           "severity": "High",
           "analyst": "Cameron Diaz",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Compliance Check — Compliance Check"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "alert-triage-008",
@@ -853,7 +853,7 @@
           "typology": "Unusual geography",
           "severity": "Critical",
           "analyst": "Drew Wilson",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Service Window — Service Window"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Service Window — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "alert-triage-009",
@@ -862,7 +862,7 @@
           "typology": "Velocity",
           "severity": "Low",
           "analyst": "Emerson Clark",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Quality Sample — Quality Sample"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "alert-triage-010",
@@ -871,7 +871,7 @@
           "typology": "Other",
           "severity": "Medium",
           "analyst": "Hayden Kim",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Management Review — Management Review"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Management Review — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "alert-triage-011",
@@ -880,7 +880,7 @@
           "typology": "Structuring",
           "severity": "High",
           "analyst": "Jamie Rivera",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Exception Follow-up — Exception Follow-up"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "alert-triage-012",
@@ -889,7 +889,7 @@
           "typology": "Rapid movement",
           "severity": "Critical",
           "analyst": "Kai Thompson",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Evidence Package — Evidence Package"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "alert-triage-013",
@@ -898,7 +898,7 @@
           "typology": "Unusual geography",
           "severity": "Low",
           "analyst": "Logan Shah",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Planning Cycle — Planning Cycle"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "alert-triage-014",
@@ -907,7 +907,7 @@
           "typology": "Velocity",
           "severity": "Medium",
           "analyst": "Parker Evans",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Performance Review — Performance Review"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "alert-triage-015",
@@ -916,7 +916,7 @@
           "typology": "Other",
           "severity": "High",
           "analyst": "Quinn Murphy",
-          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Final Verification — Final Verification"
+          "triageNotes": "Review same-day inbound and outbound transfers before disposition. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1008,7 +1008,7 @@
           "state": "open",
           "caseId": "AML-TRANSA-0001",
           "leadAnalyst": "Avery Morgan",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — North Region — North Region",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — North Region — North Region — North Region — North Region — North Region",
           "dueDate": "2026-07-24",
           "priority": "Standard"
         },
@@ -1017,8 +1017,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0002",
           "leadAnalyst": "Jordan Lee",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Enterprise Account — Enterprise Account",
-          "dueDate": "2026-07-26",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "dueDate": "2026-07-29",
           "priority": "High"
         },
         {
@@ -1026,8 +1026,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0003",
           "leadAnalyst": "Taylor Brooks",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Quarterly Cycle — Quarterly Cycle",
-          "dueDate": "2026-07-28",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "dueDate": "2026-08-03",
           "priority": "Urgent"
         },
         {
@@ -1035,8 +1035,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0004",
           "leadAnalyst": "Morgan Chen",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Priority Queue — Priority Queue",
-          "dueDate": "2026-07-30",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "dueDate": "2026-08-08",
           "priority": "Standard"
         },
         {
@@ -1044,8 +1044,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0005",
           "leadAnalyst": "Riley Patel",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Operations Review — Operations Review",
-          "dueDate": "2026-08-01",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "dueDate": "2026-08-13",
           "priority": "High"
         },
         {
@@ -1053,8 +1053,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0006",
           "leadAnalyst": "Casey Nguyen",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Customer Request — Customer Request",
-          "dueDate": "2026-08-03",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "dueDate": "2026-08-18",
           "priority": "Urgent"
         },
         {
@@ -1062,8 +1062,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0007",
           "leadAnalyst": "Cameron Diaz",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Compliance Check — Compliance Check",
-          "dueDate": "2026-08-05",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "dueDate": "2026-08-23",
           "priority": "Standard"
         },
         {
@@ -1071,8 +1071,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0008",
           "leadAnalyst": "Drew Wilson",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Service Window — Service Window",
-          "dueDate": "2026-08-07",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "dueDate": "2026-08-28",
           "priority": "High"
         },
         {
@@ -1080,8 +1080,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0009",
           "leadAnalyst": "Emerson Clark",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Quality Sample — Quality Sample",
-          "dueDate": "2026-08-09",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "dueDate": "2026-09-02",
           "priority": "Urgent"
         },
         {
@@ -1089,8 +1089,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0010",
           "leadAnalyst": "Hayden Kim",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Management Review — Management Review",
-          "dueDate": "2026-08-11",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "dueDate": "2026-09-07",
           "priority": "Standard"
         },
         {
@@ -1098,8 +1098,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0011",
           "leadAnalyst": "Jamie Rivera",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Exception Follow-up — Exception Follow-up",
-          "dueDate": "2026-08-13",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "dueDate": "2026-09-12",
           "priority": "High"
         },
         {
@@ -1107,8 +1107,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0012",
           "leadAnalyst": "Kai Thompson",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Evidence Package — Evidence Package",
-          "dueDate": "2026-08-15",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "dueDate": "2026-09-17",
           "priority": "Urgent"
         },
         {
@@ -1116,8 +1116,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0013",
           "leadAnalyst": "Logan Shah",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Planning Cycle — Planning Cycle",
-          "dueDate": "2026-08-17",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "dueDate": "2026-09-22",
           "priority": "Standard"
         },
         {
@@ -1125,8 +1125,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0014",
           "leadAnalyst": "Parker Evans",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Performance Review — Performance Review",
-          "dueDate": "2026-08-19",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "dueDate": "2026-09-27",
           "priority": "High"
         },
         {
@@ -1134,8 +1134,8 @@
           "state": "open",
           "caseId": "AML-TRANSA-0015",
           "leadAnalyst": "Quinn Murphy",
-          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Final Verification — Final Verification",
-          "dueDate": "2026-08-21",
+          "scope": "Review alerted accounts, counterparties, and ninety days of transaction history. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "dueDate": "2026-10-02",
           "priority": "Urgent"
         }
       ]
@@ -1235,7 +1235,7 @@
           "caseId": "AML-TRANSA-0001",
           "jurisdiction": "US FinCEN",
           "filingDeadline": "2026-08-05",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — North Region — North Region",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — North Region — North Region — North Region — North Region — North Region",
           "filingChannel": "Local export"
         },
         {
@@ -1243,8 +1243,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0002",
           "jurisdiction": "UK NCA",
-          "filingDeadline": "2026-08-07",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Enterprise Account — Enterprise Account",
+          "filingDeadline": "2026-08-10",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "filingChannel": "Manual portal"
         },
         {
@@ -1252,8 +1252,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0003",
           "jurisdiction": "EU FIU",
-          "filingDeadline": "2026-08-09",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Quarterly Cycle — Quarterly Cycle",
+          "filingDeadline": "2026-08-15",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "filingChannel": "Configured integration"
         },
         {
@@ -1261,8 +1261,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0004",
           "jurisdiction": "Other",
-          "filingDeadline": "2026-08-11",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Priority Queue — Priority Queue",
+          "filingDeadline": "2026-08-20",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "filingChannel": "Local export"
         },
         {
@@ -1270,8 +1270,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0005",
           "jurisdiction": "US FinCEN",
-          "filingDeadline": "2026-08-13",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Operations Review — Operations Review",
+          "filingDeadline": "2026-08-25",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "filingChannel": "Manual portal"
         },
         {
@@ -1279,8 +1279,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0006",
           "jurisdiction": "UK NCA",
-          "filingDeadline": "2026-08-15",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Customer Request — Customer Request",
+          "filingDeadline": "2026-08-30",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "filingChannel": "Configured integration"
         },
         {
@@ -1288,8 +1288,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0007",
           "jurisdiction": "EU FIU",
-          "filingDeadline": "2026-08-17",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Compliance Check — Compliance Check",
+          "filingDeadline": "2026-09-04",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "filingChannel": "Local export"
         },
         {
@@ -1297,8 +1297,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0008",
           "jurisdiction": "Other",
-          "filingDeadline": "2026-08-19",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Service Window — Service Window",
+          "filingDeadline": "2026-09-09",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "filingChannel": "Manual portal"
         },
         {
@@ -1306,8 +1306,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0009",
           "jurisdiction": "US FinCEN",
-          "filingDeadline": "2026-08-21",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Quality Sample — Quality Sample",
+          "filingDeadline": "2026-09-14",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "filingChannel": "Configured integration"
         },
         {
@@ -1315,8 +1315,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0010",
           "jurisdiction": "UK NCA",
-          "filingDeadline": "2026-08-23",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Management Review — Management Review",
+          "filingDeadline": "2026-09-19",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "filingChannel": "Local export"
         },
         {
@@ -1324,8 +1324,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0011",
           "jurisdiction": "EU FIU",
-          "filingDeadline": "2026-08-25",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Exception Follow-up — Exception Follow-up",
+          "filingDeadline": "2026-09-24",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "filingChannel": "Manual portal"
         },
         {
@@ -1333,8 +1333,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0012",
           "jurisdiction": "Other",
-          "filingDeadline": "2026-08-27",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Evidence Package — Evidence Package",
+          "filingDeadline": "2026-09-29",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "filingChannel": "Configured integration"
         },
         {
@@ -1342,8 +1342,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0013",
           "jurisdiction": "US FinCEN",
-          "filingDeadline": "2026-08-29",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Planning Cycle — Planning Cycle",
+          "filingDeadline": "2026-10-04",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "filingChannel": "Local export"
         },
         {
@@ -1351,8 +1351,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0014",
           "jurisdiction": "UK NCA",
-          "filingDeadline": "2026-08-31",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Performance Review — Performance Review",
+          "filingDeadline": "2026-10-09",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "filingChannel": "Manual portal"
         },
         {
@@ -1360,8 +1360,8 @@
           "state": "draft",
           "caseId": "AML-TRANSA-0015",
           "jurisdiction": "EU FIU",
-          "filingDeadline": "2026-09-02",
-          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Final Verification — Final Verification",
+          "filingDeadline": "2026-10-14",
+          "narrative": "Draft narrative based on locally reviewed transaction evidence; requires compliance approval. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "filingChannel": "Configured integration"
         }
       ]
@@ -1472,7 +1472,7 @@
           "reviewReason": "Risk event",
           "currentRisk": "Medium",
           "owner": "Jordan Lee",
-          "dueDate": "2026-08-17"
+          "dueDate": "2026-08-20"
         },
         {
           "id": "periodic-review-003",
@@ -1481,7 +1481,7 @@
           "reviewReason": "Ownership change",
           "currentRisk": "High",
           "owner": "Taylor Brooks",
-          "dueDate": "2026-08-19"
+          "dueDate": "2026-08-25"
         },
         {
           "id": "periodic-review-004",
@@ -1490,7 +1490,7 @@
           "reviewReason": "Regulatory request",
           "currentRisk": "Low",
           "owner": "Morgan Chen",
-          "dueDate": "2026-08-21"
+          "dueDate": "2026-08-30"
         },
         {
           "id": "periodic-review-005",
@@ -1499,7 +1499,7 @@
           "reviewReason": "Scheduled refresh",
           "currentRisk": "Medium",
           "owner": "Riley Patel",
-          "dueDate": "2026-08-23"
+          "dueDate": "2026-09-04"
         },
         {
           "id": "periodic-review-006",
@@ -1508,7 +1508,7 @@
           "reviewReason": "Risk event",
           "currentRisk": "High",
           "owner": "Casey Nguyen",
-          "dueDate": "2026-08-25"
+          "dueDate": "2026-09-09"
         },
         {
           "id": "periodic-review-007",
@@ -1517,7 +1517,7 @@
           "reviewReason": "Ownership change",
           "currentRisk": "Low",
           "owner": "Cameron Diaz",
-          "dueDate": "2026-08-27"
+          "dueDate": "2026-09-14"
         },
         {
           "id": "periodic-review-008",
@@ -1526,7 +1526,7 @@
           "reviewReason": "Regulatory request",
           "currentRisk": "Medium",
           "owner": "Drew Wilson",
-          "dueDate": "2026-08-29"
+          "dueDate": "2026-09-19"
         },
         {
           "id": "periodic-review-009",
@@ -1535,7 +1535,7 @@
           "reviewReason": "Scheduled refresh",
           "currentRisk": "High",
           "owner": "Emerson Clark",
-          "dueDate": "2026-08-31"
+          "dueDate": "2026-09-24"
         },
         {
           "id": "periodic-review-010",
@@ -1544,7 +1544,7 @@
           "reviewReason": "Risk event",
           "currentRisk": "Low",
           "owner": "Hayden Kim",
-          "dueDate": "2026-09-02"
+          "dueDate": "2026-09-29"
         },
         {
           "id": "periodic-review-011",
@@ -1553,7 +1553,7 @@
           "reviewReason": "Ownership change",
           "currentRisk": "Medium",
           "owner": "Jamie Rivera",
-          "dueDate": "2026-09-04"
+          "dueDate": "2026-10-04"
         },
         {
           "id": "periodic-review-012",
@@ -1562,7 +1562,7 @@
           "reviewReason": "Regulatory request",
           "currentRisk": "High",
           "owner": "Kai Thompson",
-          "dueDate": "2026-09-06"
+          "dueDate": "2026-10-09"
         },
         {
           "id": "periodic-review-013",
@@ -1571,7 +1571,7 @@
           "reviewReason": "Scheduled refresh",
           "currentRisk": "Low",
           "owner": "Logan Shah",
-          "dueDate": "2026-09-08"
+          "dueDate": "2026-10-14"
         },
         {
           "id": "periodic-review-014",
@@ -1580,7 +1580,7 @@
           "reviewReason": "Risk event",
           "currentRisk": "Medium",
           "owner": "Parker Evans",
-          "dueDate": "2026-09-10"
+          "dueDate": "2026-10-19"
         },
         {
           "id": "periodic-review-015",
@@ -1589,7 +1589,7 @@
           "reviewReason": "Ownership change",
           "currentRisk": "High",
           "owner": "Quinn Murphy",
-          "dueDate": "2026-09-12"
+          "dueDate": "2026-10-24"
         }
       ]
     },
@@ -1706,7 +1706,7 @@
           "id": "compliance-reporting-002",
           "state": "requested",
           "reportType": "Case aging",
-          "periodEnd": "2026-07-02",
+          "periodEnd": "2026-07-05",
           "format": "CSV",
           "deliveryMethod": "Manual upload",
           "providerStatus": "Not configured"
@@ -1715,7 +1715,7 @@
           "id": "compliance-reporting-003",
           "state": "requested",
           "reportType": "SAR register",
-          "periodEnd": "2026-07-04",
+          "periodEnd": "2026-07-10",
           "format": "JSON",
           "deliveryMethod": "Configured integration",
           "providerStatus": "Configured"
@@ -1724,7 +1724,7 @@
           "id": "compliance-reporting-004",
           "state": "requested",
           "reportType": "Risk coverage",
-          "periodEnd": "2026-07-06",
+          "periodEnd": "2026-07-15",
           "format": "PDF",
           "deliveryMethod": "Local download",
           "providerStatus": "Not required"
@@ -1733,7 +1733,7 @@
           "id": "compliance-reporting-005",
           "state": "requested",
           "reportType": "Alert operations",
-          "periodEnd": "2026-07-08",
+          "periodEnd": "2026-07-20",
           "format": "CSV",
           "deliveryMethod": "Manual upload",
           "providerStatus": "Not configured"
@@ -1742,7 +1742,7 @@
           "id": "compliance-reporting-006",
           "state": "requested",
           "reportType": "Case aging",
-          "periodEnd": "2026-07-10",
+          "periodEnd": "2026-07-25",
           "format": "JSON",
           "deliveryMethod": "Configured integration",
           "providerStatus": "Configured"
@@ -1751,7 +1751,7 @@
           "id": "compliance-reporting-007",
           "state": "requested",
           "reportType": "SAR register",
-          "periodEnd": "2026-07-12",
+          "periodEnd": "2026-07-30",
           "format": "PDF",
           "deliveryMethod": "Local download",
           "providerStatus": "Not required"
@@ -1760,7 +1760,7 @@
           "id": "compliance-reporting-008",
           "state": "requested",
           "reportType": "Risk coverage",
-          "periodEnd": "2026-07-14",
+          "periodEnd": "2026-08-04",
           "format": "CSV",
           "deliveryMethod": "Manual upload",
           "providerStatus": "Not configured"
@@ -1769,7 +1769,7 @@
           "id": "compliance-reporting-009",
           "state": "requested",
           "reportType": "Alert operations",
-          "periodEnd": "2026-07-16",
+          "periodEnd": "2026-08-09",
           "format": "JSON",
           "deliveryMethod": "Configured integration",
           "providerStatus": "Configured"
@@ -1778,7 +1778,7 @@
           "id": "compliance-reporting-010",
           "state": "requested",
           "reportType": "Case aging",
-          "periodEnd": "2026-07-18",
+          "periodEnd": "2026-08-14",
           "format": "PDF",
           "deliveryMethod": "Local download",
           "providerStatus": "Not required"
@@ -1787,7 +1787,7 @@
           "id": "compliance-reporting-011",
           "state": "requested",
           "reportType": "SAR register",
-          "periodEnd": "2026-07-20",
+          "periodEnd": "2026-08-19",
           "format": "CSV",
           "deliveryMethod": "Manual upload",
           "providerStatus": "Not configured"
@@ -1796,7 +1796,7 @@
           "id": "compliance-reporting-012",
           "state": "requested",
           "reportType": "Risk coverage",
-          "periodEnd": "2026-07-22",
+          "periodEnd": "2026-08-24",
           "format": "JSON",
           "deliveryMethod": "Configured integration",
           "providerStatus": "Configured"
@@ -1805,7 +1805,7 @@
           "id": "compliance-reporting-013",
           "state": "requested",
           "reportType": "Alert operations",
-          "periodEnd": "2026-07-24",
+          "periodEnd": "2026-08-29",
           "format": "PDF",
           "deliveryMethod": "Local download",
           "providerStatus": "Not required"
@@ -1814,7 +1814,7 @@
           "id": "compliance-reporting-014",
           "state": "requested",
           "reportType": "Case aging",
-          "periodEnd": "2026-07-26",
+          "periodEnd": "2026-09-03",
           "format": "CSV",
           "deliveryMethod": "Manual upload",
           "providerStatus": "Not configured"
@@ -1823,7 +1823,7 @@
           "id": "compliance-reporting-015",
           "state": "requested",
           "reportType": "SAR register",
-          "periodEnd": "2026-07-28",
+          "periodEnd": "2026-09-08",
           "format": "JSON",
           "deliveryMethod": "Configured integration",
           "providerStatus": "Configured"
