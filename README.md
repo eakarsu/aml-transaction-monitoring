@@ -3,7 +3,7 @@
 Industry: **Financial Services**  
 Specialization: **Aml Transaction Monitoring**
 
-This standalone application consolidates source-backed capabilities into 624 optimized features, including 67 visible data-backed or AI-enabled views. Its public demo SQLite database contains 360 sanitized source rows across 24 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 624 optimized features, including all 624 source-backed feature views. Its public demo SQLite database contains 360 sanitized source rows across 24 imported tables and 120 operational workflow records.
 
 ## Run locally
 
